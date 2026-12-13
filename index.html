@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="seo-title">TestedAIPicks — Task-Based Tested AI Tools, Free Limits &amp; Real Benchmarks</title>
+  <meta
+    id="seo-desc"
+    name="description"
+    content="Pick your task and get tested AI solutions. Compare free vs paid AI tools, real accuracy tests, AI agents, and alternatives for video editing, coding, product photos, and Excel."
+  />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link id="seo-canonical" rel="canonical" href="https://testedaipicks.pages.dev/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta id="og-title" property="og:title" content="TestedAIPicks — Tested AI Solutions By Task" />
+  <meta
+    id="og-desc"
+    property="og:description"
+    content="Find tested AI tools by task, free tier limits, accuracy benchmarks, and alternatives."
+  />
+  <meta property="og:type" content="website" />
+  <meta id="og-url" property="og:url" content="https://testedaipicks.pages.dev/" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json" id="schema-website">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "TestedAIPicks",
+      "url": "https://testedaipicks.pages.dev/",
+      "description": "Task-based tested AI solutions, free vs paid comparisons, accuracy tests, and AI agents directory."
+    }
+  </script>
+
+  <script type="application/ld+json" id="schema-itemlist">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Tested AI Tools",
+      "itemListElement": []
+    }
+  </script>
+
+  <script type="application/ld+json" id="schema-faq">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does TestedAIPicks choose AI tools instead of listing every tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each task highlights tested options with real free-tier limits, pass/fail test notes, accuracy notes, and backup alternatives so users pick the right tool faster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are free AI tools actually free or do they have hidden limits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every tool card specifies free-tier limits, export or credit caps, and when upgrading to a paid plan makes sense."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I find AI agents and alternatives if a tool stops working or hits a paywall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each task includes workflow/agent picks and tested alternatives for common bottlenecks."
+          }
+        }
+      ]
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="reset-home">
+        <span class="brand-mark">TP</span>
+        <span class="brand-name">TestedAIPicks</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#task-finder">Tasks</a>
+        <a href="#benchmarks">Accuracy Tests</a>
+        <a href="#keyword-hubs">Guides</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="task-finder" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="eyebrow">Task-Based Tested AI Solutions</p>
+        <h1 id="hero-heading">Pick Your Task. Get Tested AI Picks That Actually Work.</h1>
+        <p class="hero-sub">
+          Skip bloated 500-tool lists. Select what you need done—video editing, website coding,
+          product photography, or Excel automation—and see free limits, real test verdicts, and backups.
+        </p>
+
+        <div class="controls-bar">
+          <label class="sr-only" for="tool-search">Search task, tool, or keyword</label>
+          <input
+            type="search"
+            id="tool-search"
+            class="search-input"
+            placeholder="Search e.g. product photography, Excel agent, free video editor, coding..."
+          />
+          <div class="pricing-filters" role="group" aria-label="Filter by pricing and type">
+            <button type="button" class="chip active" data-pricing="all">All Tools</button>
+            <button type="button" class="chip" data-pricing="free-tier">Has Free Tier</button>
+            <button type="button" class="chip" data-pricing="agent">AI Agents / Workflows</button>
+          </div>
+        </div>
+
+        <div class="task-pills" id="task-pills" role="tablist" aria-label="Select a task"></div>
+
+        <div class="active-context" id="active-context" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="results-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="results-heading">Tested AI Solutions</h2>
+          <p id="results-count" class="muted"></p>
+        </div>
+        <div class="cards-grid" id="solutions-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="benchmarks" aria-labelledby="benchmarks-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="benchmarks-heading">Tested Accuracy &amp; Free vs. Paid Snapshot</h2>
+          <p class="muted">Quick comparison of real strengths, failure points, and free limits.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Tool</th>
+                <th>Best Task</th>
+                <th>Free Limit</th>
+                <th>Strength (Pass)</th>
+                <th>Watch Out (Fail)</th>
+                <th>Tested</th>
+              </tr>
+            </thead>
+            <tbody id="benchmark-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keyword-hubs" aria-labelledby="hubs-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="hubs-heading">Popular Task &amp; Comparison Topics</h2>
+          <p class="muted">Click any topic to filter tested picks and jump straight to the answer.</p>
+        </div>
+        <div class="hub-grid" id="hub-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TestedAIPicks</strong> — Task-based tested AI tools, free vs. paid comparisons, and alternatives.
+      </div>
+      <div class="muted" id="footer-note">
+        Always verify live pricing and free quotas on each tool's official site before billing.
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
